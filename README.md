@@ -1,1 +1,0 @@
-# SQL-Based-E-Commerce-Database-Management-System
